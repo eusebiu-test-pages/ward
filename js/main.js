@@ -216,7 +216,7 @@ function handleContactForm() {
     submitBtn.disabled = true;
     
     setTimeout(() => {
-        alert('Mulțumim pentru mesajul dumneavoastră! Dr. Smith vă va răspunde în termen de 24 de ore.');
+        alert('Mulțumim pentru mesajul dumneavoastră! Psiholog Hreniuc Liviu-Ioan vă va răspunde în termen de 24 de ore.');
         document.getElementById('contact-form').reset();
         submitBtn.textContent = originalText;
         submitBtn.disabled = false;

@@ -1,4 +1,4 @@
-# Site-ul de Psihologie - Dr. Sarah Smith
+# Site-ul de Psihologie - Psiholog Hreniuc Liviu-Ioan
 
 Site web profesional pentru o practică de psihologie construit cu HTML, CSS și JavaScript vanilla.
 
